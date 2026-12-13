@@ -1,0 +1,17 @@
+# Manual test checklist (tick and note results yourself)
+- [ ] Admin create via CLI; login; wrong password rejected
+- [ ] Student registration (dup email/roll rejected, weak password rejected)
+- [ ] Faculty created by admin; student cannot open /admin pages
+- [ ] Consent shown before enrollment; withdraw deletes face data
+- [ ] Enrollment works; same face on a second account is refused
+- [ ] Face attendance marks once; second try says already marked
+- [ ] Photo on phone is rejected (record outcome), video replay (record outcome)
+- [ ] Unknown person -> alert appears for faculty; no attendance
+- [ ] Manual attendance + correction needs reason; audit log shows it
+- [ ] Offline: disable Wi-Fi, save manual change -> shows queued; re-enable -> synced
+- [ ] Timetable overlap rejected; holiday blocks starting a session
+- [ ] Leave request -> approve -> percentage excludes that day (policy excuse)
+- [ ] Low attendance alert on student dashboard and notification on session stop
+- [ ] Reports: CSV opens in Excel, PDF opens, Print preview clean
+- [ ] Backup, validate, restore; restart backend afterwards
+- [ ] Mobile width layout of dashboards

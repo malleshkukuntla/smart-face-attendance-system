@@ -1,0 +1,43 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/instance/
+backend/backups/*.db
+backend/models_onnx/*.onnx
+frontend/dist/
+.pytest_cache/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Private face data and generated files
+face_data/
+face_uploads/
+embeddings/
+uploads/
+*.npy
+*.npz
+
+# Logs and temporary files
+*.log
+__pycache__/
+.pytest_cache/
+
+# All database backups
+backend/backups/
+
+# Local database files
+backend/instance/
+
+# Face recognition models
+backend/models_onnx/
+
